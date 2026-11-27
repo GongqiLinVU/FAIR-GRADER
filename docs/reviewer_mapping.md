@@ -4,7 +4,7 @@ TE-2026-000259 · Target submission 17 December 2026
 
 ## Manuscript length
 
-The original submission PDF and the current red-marked Overleaf build are both **11 pages**. Use 11 pages as the working baseline. A draft of up to 12 pages is acceptable during revision. Check the compiled total after each round. If a change would take the draft beyond 12 pages, trim nearby repetition or consolidate tables before adding further material.
+The original submission PDF is **11 pages**. The current red-marked Overleaf build is **10 pages** after the R2c revision. Use 11 pages as the working baseline. A draft of up to 12 pages is acceptable during revision. Check the compiled total after each round. If a change would take the draft beyond 12 pages, trim nearby repetition or consolidate tables before adding further material.
 
 Aim for 11 pages or fewer at final review. If the paper is in the Scholarship of Application or Discovery category, aim for 10 pages to stay within the decision letter's no-charge allowance, subject to retaining the explanations and evidence requested by the reviewers. The letter gives Scholarship of Integration a 12-page no-charge allowance. These thresholds refer to published journal pages. Confirm the submission category and any applicable charges before final submission.
 
@@ -27,7 +27,10 @@ Reviewer 2 requested reconciliation of grading times and agreement results acros
 | R2b · weight optimization | III-D, Algorithm 1 | Described five phases and accumulated a gradient without dividing by the number of projects used for MSE. | Shows fixed criterion scores, uniform initialization, MSE and its normalized gradient, simplex projection and the fitted weight vector. Evaluation projects use these weights without their reference totals. | Makes the calibration update and its relationship to scoring explicit. |
 | R2b · baseline weights | III-E numerical example and IV-A, text around Table II | Illustrated five weights with an incorrect sum. The relation between Table II and optimized weights was implicit. | Shows a seven-criterion fixed-weight example totaling 83.30. Describes Table II as the predefined vector and records that the original fitted vector and calibration membership could not be recovered from the archived totals. | Distinguishes the printed rubric, the proposed calibration procedure and the limits of the historical record. |
 
-**Status** · R2d, R2e, R1b and R2b manuscript edits are awaiting author acceptance. The current red-marked draft remains 11 pages. Final page and line numbers will be added to the point-by-point response after pagination is stable.
+| R2c · data leakage | IV-A, Data separation for held-out evaluation | The manuscript did not specify how held-out projects and reference scores were excluded from calibration and both retrieval branches. | The reconstructed protocol defines disjoint project sets, a fixed retrieval corpus, checks for overlap and near duplicates, and access to evaluation reference scores only after predictions are fixed. | Documents where leakage could occur and the controls for a future held-out run. |
+| R2c · historical evidence and writeback | IV-C, V-B and VI | Historical comparisons were stated without a qualification about split and corpus provenance. The discussion described annotations flowing back into retrieval. | Historical comparisons are described as descriptive because corpus snapshots, split membership and writeback logs are unavailable in the recovered materials. Reviewed annotations can inform later versions of the corpus. | Distinguishes the recoverable historical evidence from the reconstructed evaluation protocol. Existing offline tests passed, including split and retrieval checks. Those tests use synthetic fixtures. |
+
+**Status** · R2d, R2e, R1b, R2b and R2c manuscript edits are awaiting author acceptance. The current red-marked draft is 10 pages. Final page and line numbers will be added to the point-by-point response after pagination is stable.
 
 ## Full work plan
 
