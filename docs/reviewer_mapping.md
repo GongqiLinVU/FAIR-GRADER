@@ -70,7 +70,7 @@ In the revised PDF, [13] Paiva et al., [14] Jukiewicz, [15] Byun et al., and [16
 
 Thank you for flagging the issues in the equations and pseudocode. In the submitted FAIR-GRADER manuscript, Section II reviews related work and Section III presents the grading model and optimization. The DC-motor and Lyapunov material and Eq. (55) referenced in the questionnaire do not appear in this manuscript. The relevant scoring pseudocode in Algorithm 2 has been revised to specify the outputs and clarify where results can be archived. Algorithm 1 now states the gradient and projection used for rubric-weight calibration.
 
-**Status** · R1a–R1d, R2a–R2h, and AE1–AE5 manuscript edits are awaiting author acceptance. The current red-marked draft is 10 pages. Final page and line numbers will be added to the point-by-point response after pagination is stable.
+**Status** · R1a–R1d, R2a–R2h, and AE1–AE5 manuscript edits are awaiting author acceptance. The current red-marked draft is 10 pages. A draft response has been prepared for all 17 tracked items. It uses manuscript sections and table numbers. Final page and line references are pending author review and stable pagination.
 
 ## Full work plan
 
