@@ -53,6 +53,19 @@ Reviewer 2 requested reconciliation of grading times and agreement results acros
 
 | 🔴 R1d · citation alignment and archival sources | I, II-A, II-B, II-F and References | The original text cited general LLM reasoning, agent and tool-use papers for grading-specific claims. One arXiv link led to a work with different authors and title. | Rewrites the affected claims, adds Keuning et al. for programming feedback and Lewis et al. for RAG, and cites Borgeaud et al. for retrieval-augmented language modeling. Removes bibliography entries with no remaining citations. | The revised LaTeX has a matching entry for all 17 active citation keys. The bibliography renumbers in the revised draft. |
 
+### R1d citation crosswalk
+
+Reference numbers in the reviewer comments refer to the submitted PDF. The revised PDF assigns new numbers after the bibliography was shortened. The old references below were removed together with the claims they had been used to support.
+
+| Submitted reference | Work | Where the cited claim was revised |
+|---|---|---|
+| [5] | Bubeck et al., *Sparks of Artificial General Intelligence* | II-A. Replaced the generic framing with studies of actual computing assessments and programming feedback. |
+| [6] | Fu et al., *Complexity-Based Prompting for Multi-Step Reasoning* | II-A. Removed the claim that this reasoning paper demonstrated improvement in essay scoring. |
+| [7] | Liu et al., *Generated Knowledge Prompting for Commonsense Reasoning* | II-A. Removed the use of a commonsense reasoning paper to support a claim about grading across academic domains. |
+| [8] | Patil et al., *Gorilla: Large Language Model Connected with Massive APIs* | II-F. Removed the claim that the tool-use paper supported retrieval drift in grading. The revised paragraph cites retrieval methods directly. |
+
+In the revised PDF, [13] Paiva et al., [14] Jukiewicz, [15] Byun et al., and [16] Keuning et al. support the computing-assessment and feedback discussion. [17] Lewis et al. and [1] Borgeaud et al. support the description of retrieval-augmented generation. These references support the rewritten text by topic rather than replacing the original four entries one for one.
+
 ### Draft response to Reviewer 1 on manuscript references
 
 Thank you for flagging the issues in the equations and pseudocode. In the submitted FAIR-GRADER manuscript, Section II reviews related work and Section III presents the grading model and optimization. The DC-motor and Lyapunov material and Eq. (55) referenced in the questionnaire do not appear in this manuscript. The relevant scoring pseudocode in Algorithm 2 has been revised to specify the outputs and clarify where results can be archived. Algorithm 1 now states the gradient and projection used for rubric-weight calibration.
