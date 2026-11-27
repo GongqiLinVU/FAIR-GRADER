@@ -2,7 +2,7 @@
 
 TE-2026-000259 · Target submission: 17 December 2026
 
-Source: decision letter to authors, including both reviewer questionnaires. IDs below are author tracking labels. Q numbers refer to the journal's questionnaire. Each row is open. Record the evidence path or commit, revised page/lines, and response-letter paragraph before closing a row.
+Source: decision letter to authors, including both reviewer questionnaires. IDs below are author tracking labels. Q numbers refer to the journal's questionnaire. See the progress log for implemented changes. Record the evidence path or commit, revised page/lines, and response-letter paragraph before closing a row.
 
 | ID and source | Requested change | Minimum work and acceptance check | Manuscript target |
 |---|---|---|---|
@@ -30,3 +30,10 @@ Source: decision letter to authors, including both reviewer questionnaires. IDs 
 2. **Method evidence.** Complete R1b and R2b/c before R2a so the worked example has a defined reference corpus, scoring rule and writeback policy. The 2B4 Implementation Report pilot can illustrate the evidence trail. Session records are optional student evidence; a dynamic KB retrieves reference material. Keep student records private.
 3. **Evaluation and interpretation.** Complete AE1–3 and R2f/g. Use paired historical scores for inferential analysis. Run a supplementary comparison only for an identified open claim and state the dataset, model version and evaluation unit.
 4. **Manuscript and response.** Complete AE4/5, R1a/c/d and R2h. Amend the manuscript after evidence review. Submit the journal-format manuscript in third person and a short point-by-point response. For each comment cite the action, supporting result and final page/lines. Check the course context, pedagogical problem, educator implications, evaluation evidence and applicable page charges.
+
+## Progress log
+
+| Items | Implementation | Evidence and remaining work |
+|---|---|---|
+| R2e · timing | Aligned abstract, introduction, results and conclusion with Table V in the Overleaf revision. | Mean time was 45 min for the human grader and 4 min for FAIR-GRADER, a reduction of 41 min (91.1%). Final response-letter page and line references are pending. |
+| R2d and R2e · agreement | Revised Section IV and Table IV in the Overleaf revision to define exact-score and quadratic-weighted kappa against expert consensus. | The Numbers workbook shared columns match the complete score workbook on all 140 rows. Exact match counts are 81, 6, 111 and 132 for Human, direct GPT-4, GPT-4/SKG and FAIR-GRADER respectively. Unweighted kappa is 0.565, 0.018, 0.785 and 0.941. Quadratic-weighted kappa is 0.970, 0.923, 0.989 and 0.993. The historical direct GPT-4 value of 0.65 was not reproduced by the documented exact-score calculation. Final response-letter page and line references are pending. |
