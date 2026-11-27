@@ -4,7 +4,7 @@ TE-2026-000259 · Target submission 17 December 2026
 
 ## Manuscript length
 
-The original submission PDF is **11 pages**. The current red-marked Overleaf build is **10 pages** after the R2g revision. Use 11 pages as the working baseline. A draft of up to 12 pages is acceptable during revision. Check the compiled total after each round. If a change would take the draft beyond 12 pages, trim nearby repetition or consolidate tables before adding further material.
+The original submission PDF is **11 pages**. The current red-marked Overleaf build is **10 pages** after the AE4 and R2h revisions. Use 11 pages as the working baseline. A draft of up to 12 pages is acceptable during revision. Check the compiled total after each round. If a change would take the draft beyond 12 pages, trim nearby repetition or consolidate tables before adding further material.
 
 Aim for 11 pages or fewer at final review. If the paper is in the Scholarship of Application or Discovery category, aim for 10 pages to stay within the decision letter's no-charge allowance, subject to retaining the explanations and evidence requested by the reviewers. The letter gives Scholarship of Integration a 12-page no-charge allowance. These thresholds refer to published journal pages. Confirm the submission category and any applicable charges before final submission.
 
@@ -43,7 +43,10 @@ Reviewer 2 requested reconciliation of grading times and agreement results acros
 | 🔴 R2g · fairness evidence | Abstract, I, III, IV-B and IV-C | Claimed superior fairness or unbiased scoring based primarily on agreement and error. | Reports mean signed error relative to expert consensus (+0.41, +3.19, +0.09 and +0.11 across the four graders). Notes that FAIR-GRADER overestimated four projects and underestimated four, including one 16-point overestimate. Describes the measured outcome as expert-score alignment. | Gives the direction of score deviations and a substantial individual discrepancy alongside the averages. |
 | 🔴 R2g · educational effectiveness | Abstract, V-B and VI | Suggested improved learning, unbiased grades and narrower equity gaps. | Describes instructor review of rubric-aligned feedback and limits conclusions to the measured project-level outcomes and expert feedback ratings. Group fairness and learning gains remain questions for future evaluation. | Matches educational claims to the units and outcomes that were actually evaluated. |
 
-**Status** · R1b, R2a–R2g, and AE1–AE3 manuscript edits are awaiting author acceptance. The current red-marked draft is 10 pages. Final page and line numbers will be added to the point-by-point response after pagination is stable.
+| 🔴 AE4 · comparison with prior studies | II-A, IV-C and References | Discussed general AI grading trends with little comparison of grading tasks, references or observed results. | Adds Paiva et al. on program testing, Jukiewicz on Python assignments and Byun et al. on quizzes and team reports. Compares score-error direction and identifies differences in tasks, models and human references. | Provides direct comparisons with archival work while keeping numeric results tied to their study designs. |
+| 🔴 R2h · contribution and terms | II-F, III-E, IV-A/B and References | The novelty claim was generic, terminology was scattered and Precision@5 repeated the formula without a relevance rule. | Specifies conditional retrieval for full team submissions and the same-project comparison. Defines RAG-GPT, LLM-HKB and Precision@5. Separates feedback ratings from retrieval metrics and identifies which archived relevance judgments cannot be reproduced. | Makes the contribution and measures easier to interpret. The proposed item-level relevance rule is documented for future evaluation. |
+
+**Status** · R1b, R2a–R2h, and AE1–AE4 manuscript edits are awaiting author acceptance. The current red-marked draft is 10 pages. Final page and line numbers will be added to the point-by-point response after pagination is stable.
 
 ## Full work plan
 
@@ -56,7 +59,7 @@ Source: decision letter to authors, including both reviewer questionnaires. IDs 
 | 🔴 AE1 · AE | State evaluation goal and research questions | Frame project-level questions around grading agreement, error and time. Map each question to a comparison and outcome. | IV opening |
 | 🔴 AE2 · AE; R1 Q3 | Describe participants and projects | Course, final-year level, project domains and submission materials are now documented. Check original semesters, selection and any approved aggregate participant details if available. | IV-A, Table I |
 | 🔴 AE3 · AE | Add appropriate inference | Use project pairs for the retrospective comparison of FAIR-GRADER and GPT-4/SKG. Report the paired difference in absolute error and the project-bootstrap 95% interval. Explain dependence and sampling limits. | IV-B |
-| ⬜ AE4 · AE; R2 Q5 | Compare findings with relevant studies | Build a compact comparison of assessment unit, rubric, reference grader, metric and feedback evidence. Cite verified archival studies and explain limits of numerical comparisons. | II, discussion |
+| 🔴 AE4 · AE; R2 Q5 | Compare findings with relevant studies | Build a compact comparison of assessment unit, rubric, reference grader, metric and feedback evidence. Cite verified archival studies and explain limits of numerical comparisons. | II, discussion |
 | ⬜ AE5 · AE | Discuss limitations | Cover consensus reference, team-level unit, model/version dependence, calibration provenance, representativeness and absent learning outcomes. | Discussion |
 | ⬜ R1a · flags, Q4 | Typing errors, length and accessibility | Tighten repeated claims; walk through one project in plain language; identify actual model and explain simplex weights. Verify notation and page count. | I, III, whole paper |
 | 🔴 R1b · Q2/Q4 | Dangling repository operation | Specify Algorithm 2 line 12 input, destination and timing or remove it. Clarify whether stored evaluations become available to later projects. | III-E, Algorithm 2 |
@@ -69,7 +72,7 @@ Source: decision letter to authors, including both reviewer questionnaires. IDs 
 | 🔴 R2e · reasons, Q1/Q2/Q4; R1 Q4 | Reconcile grading times and agreement | Make a source-to-claim ledger for times, units, rater pairs, agreement and percentage reductions. Resolve or qualify each occurrence in abstract, tables, results and conclusion. | Abstract, IV, VI |
 | 🔴 R2f · reasons, Q3 | Clarify control and experimental groups | Describe repeated assessment of the same projects by four graders and the separate expert reference. Explain why the design answers grader-performance questions and what a classroom intervention would require. | IV-A |
 | 🔴 R2g · reasons, Q3/Q6 | Support fairness and educational claims | Define expert alignment operationally; report signed errors where supported. Identify missing subgroup and student-learning outcomes. Limit conclusions and describe the teaching use case. | I, IV–VI |
-| ⬜ R2h · Q4/Q5 | Explain terms and novelty | Define RAG-GPT, hybrid KB scorer, kappa and Precision@5 at first use; specify what counts as a relevant retrieval. Use AE4 to distinguish the contribution from existing rubric graders. | II–IV |
+| 🔴 R2h · Q4/Q5 | Explain terms and novelty | Define RAG-GPT, hybrid KB scorer, kappa and Precision@5 at first use; specify what counts as a relevant retrieval. Use AE4 to distinguish the contribution from existing rubric graders. | II–IV |
 
 ## Implementation sequence
 
