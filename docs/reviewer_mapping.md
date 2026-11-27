@@ -4,7 +4,7 @@ TE-2026-000259 · Target submission 17 December 2026
 
 ## Manuscript length
 
-The original submission PDF is **11 pages**. The current red-marked Overleaf build is **10 pages** after the AE4 and R2h revisions. Use 11 pages as the working baseline. A draft of up to 12 pages is acceptable during revision. Check the compiled total after each round. If a change would take the draft beyond 12 pages, trim nearby repetition or consolidate tables before adding further material.
+The original submission PDF is **11 pages**. The current red-marked Overleaf build is **10 pages** after the AE5 revision. Use 11 pages as the working baseline. A draft of up to 12 pages is acceptable during revision. Check the compiled total after each round. If a change would take the draft beyond 12 pages, trim nearby repetition or consolidate tables before adding further material.
 
 Aim for 11 pages or fewer at final review. If the paper is in the Scholarship of Application or Discovery category, aim for 10 pages to stay within the decision letter's no-charge allowance, subject to retaining the explanations and evidence requested by the reviewers. The letter gives Scholarship of Integration a 12-page no-charge allowance. These thresholds refer to published journal pages. Confirm the submission category and any applicable charges before final submission.
 
@@ -46,7 +46,9 @@ Reviewer 2 requested reconciliation of grading times and agreement results acros
 | 🔴 AE4 · comparison with prior studies | II-A, IV-C and References | Discussed general AI grading trends with little comparison of grading tasks, references or observed results. | Adds Paiva et al. on program testing, Jukiewicz on Python assignments and Byun et al. on quizzes and team reports. Compares score-error direction and identifies differences in tasks, models and human references. | Provides direct comparisons with archival work while keeping numeric results tied to their study designs. |
 | 🔴 R2h · contribution and terms | II-F, III-E, IV-A/B and References | The novelty claim was generic, terminology was scattered and Precision@5 repeated the formula without a relevance rule. | Specifies conditional retrieval for full team submissions and the same-project comparison. Defines RAG-GPT, LLM-HKB and Precision@5. Separates feedback ratings from retrieval metrics and identifies which archived relevance judgments cannot be reproduced. | Makes the contribution and measures easier to interpret. The proposed item-level relevance rule is documented for future evaluation. |
 
-**Status** · R1b, R2a–R2h, and AE1–AE4 manuscript edits are awaiting author acceptance. The current red-marked draft is 10 pages. Final page and line numbers will be added to the point-by-point response after pagination is stable.
+| 🔴 AE5 · evaluation limitations | IV-D, Limitations of the Evaluation | Limitations were dispersed and the conclusion repeated some of them. | Adds one subsection covering the team-project sample, single course, lecturer consensus and unreported inter-lecturer agreement, bootstrap assumption, historical retrieval and calibration provenance, and missing student-level outcomes. | Explains which evidence would be needed for broader generalization, an isolated retrieval effect, subgroup fairness or learning gains. |
+
+**Status** · R1b, R2a–R2h, and AE1–AE5 manuscript edits are awaiting author acceptance. The current red-marked draft is 10 pages. Final page and line numbers will be added to the point-by-point response after pagination is stable.
 
 ## Full work plan
 
@@ -60,7 +62,7 @@ Source: decision letter to authors, including both reviewer questionnaires. IDs 
 | 🔴 AE2 · AE; R1 Q3 | Describe participants and projects | Course, final-year level, project domains and submission materials are now documented. Check original semesters, selection and any approved aggregate participant details if available. | IV-A, Table I |
 | 🔴 AE3 · AE | Add appropriate inference | Use project pairs for the retrospective comparison of FAIR-GRADER and GPT-4/SKG. Report the paired difference in absolute error and the project-bootstrap 95% interval. Explain dependence and sampling limits. | IV-B |
 | 🔴 AE4 · AE; R2 Q5 | Compare findings with relevant studies | Build a compact comparison of assessment unit, rubric, reference grader, metric and feedback evidence. Cite verified archival studies and explain limits of numerical comparisons. | II, discussion |
-| ⬜ AE5 · AE | Discuss limitations | Cover consensus reference, team-level unit, model/version dependence, calibration provenance, representativeness and absent learning outcomes. | Discussion |
+| 🔴 AE5 · AE | Discuss limitations | Cover consensus reference, team-level unit, model/version dependence, calibration provenance, representativeness and absent learning outcomes. | Discussion |
 | ⬜ R1a · flags, Q4 | Typing errors, length and accessibility | Tighten repeated claims; walk through one project in plain language; identify actual model and explain simplex weights. Verify notation and page count. | I, III, whole paper |
 | 🔴 R1b · Q2/Q4 | Dangling repository operation | Specify Algorithm 2 line 12 input, destination and timing or remove it. Clarify whether stored evaluations become available to later projects. | III-E, Algorithm 2 |
 | ⬜ R1c · Q2/Q4/Q5 | Motor-drive model, Eq. 55, Lyapunov and motor citations | Check submitted PDF against each locator; record what is present. Reply courteously with verified section/equation references for any mismatch. | Response letter |
