@@ -4,7 +4,7 @@ TE-2026-000259 · Target submission 17 December 2026
 
 ## Manuscript length
 
-The original submission PDF is **11 pages**. The current red-marked Overleaf build is **10 pages** after the R2c revision. Use 11 pages as the working baseline. A draft of up to 12 pages is acceptable during revision. Check the compiled total after each round. If a change would take the draft beyond 12 pages, trim nearby repetition or consolidate tables before adding further material.
+The original submission PDF is **11 pages**. The current red-marked Overleaf build is **11 pages** after the AE2 revision. Use 11 pages as the working baseline. A draft of up to 12 pages is acceptable during revision. Check the compiled total after each round. If a change would take the draft beyond 12 pages, trim nearby repetition or consolidate tables before adding further material.
 
 Aim for 11 pages or fewer at final review. If the paper is in the Scholarship of Application or Discovery category, aim for 10 pages to stay within the decision letter's no-charge allowance, subject to retaining the explanations and evidence requested by the reviewers. The letter gives Scholarship of Integration a 12-page no-charge allowance. These thresholds refer to published journal pages. Confirm the submission category and any applicable charges before final submission.
 
@@ -36,7 +36,9 @@ Reviewer 2 requested reconciliation of grading times and agreement results acros
 | 🔴 AE1 · evaluation goal and research questions | Opening of IV and IV-B results overview | Introduced the sections without explicit research questions. | Adds RQ1 on alignment with expert consensus, RQ2 on mean grading time and RQ3 on retrieval precision and expert-rated feedback. The results overview maps each question to its reported measures. | Makes the goal explicit and links the questions to available study outcomes. |
 | 🔴 R2f · evaluation design and groups | IV-A, Experimental Setup | Listed the dataset and grader types without explaining the paired comparison or the role of student groups. | Defines the team project as the unit, pairs four grader totals with one expert-consensus total per project, and explains the absence of student assignment and learning outcomes. | Identifies the comparison conditions, common reference and scope of the study design. |
 
-**Status** · R2d, R2e, R1b, R2b and R2c, R2a, AE1 and R2f manuscript edits are awaiting author acceptance. The current red-marked draft is 10 pages. Final page and line numbers will be added to the point-by-point response after pagination is stable.
+| 🔴 AE2 · project and participant context | IV-A, Dataset and Table I | Gave the domain counts and listed the submission artifacts without stating what participant and cohort details were available. | Identifies the 140 observations as team projects, retains the five domain counts and submission artifacts, and lists the unverified course, semester, selection and individual demographic fields. | Answers the editor with the available project information and identifies why demographic subgroup analysis and cohort representativeness cannot be assessed. |
+
+**Status** · R1b, R2a–R2f, AE1 and AE2 manuscript edits are awaiting author acceptance. The current red-marked draft is 11 pages. Final page and line numbers will be added to the point-by-point response after pagination is stable.
 
 ## Full work plan
 
@@ -47,7 +49,7 @@ Source: decision letter to authors, including both reviewer questionnaires. IDs 
 | ID and source | Requested change | Minimum work and acceptance check | Manuscript target |
 |---|---|---|---|
 | 🔴 AE1 · AE | State evaluation goal and research questions | Frame project-level questions around grading agreement, error and time. Map each question to a comparison and outcome. | IV opening |
-| ⬜ AE2 · AE; R1 Q3 | Describe participants and projects | Identify course, semester, project types, sampling, submission materials and available demographics. Distinguish 140 teams from student headcount. Document unavailable fields and avoid substituting the 2026 cohort. | IV-A, Table I |
+| 🔴 AE2 · AE; R1 Q3 | Describe participants and projects | Identify course, semester, project types, sampling, submission materials and available demographics. Distinguish 140 teams from student headcount. Document unavailable fields and avoid substituting the 2026 cohort. | IV-A, Table I |
 | ⬜ AE3 · AE | Add appropriate inference | Prespecify project as pairing unit and primary comparison. Report paired difference in absolute error and project-bootstrap 95% CI with script and seed. Explain dependence and sampling limits. | IV-B |
 | ⬜ AE4 · AE; R2 Q5 | Compare findings with relevant studies | Build a compact comparison of assessment unit, rubric, reference grader, metric and feedback evidence. Cite verified archival studies and explain limits of numerical comparisons. | II, discussion |
 | ⬜ AE5 · AE | Discuss limitations | Cover consensus reference, team-level unit, model/version dependence, calibration provenance, representativeness and absent learning outcomes. | Discussion |
