@@ -4,7 +4,7 @@ TE-2026-000259 · Target submission 17 December 2026
 
 ## Manuscript length
 
-The original submission PDF is **11 pages**. The current red-marked Overleaf build is **11 pages** after the AE2 revision. Use 11 pages as the working baseline. A draft of up to 12 pages is acceptable during revision. Check the compiled total after each round. If a change would take the draft beyond 12 pages, trim nearby repetition or consolidate tables before adding further material.
+The original submission PDF is **11 pages**. The current red-marked Overleaf build is **11 pages** after the AE3 revision. Use 11 pages as the working baseline. A draft of up to 12 pages is acceptable during revision. Check the compiled total after each round. If a change would take the draft beyond 12 pages, trim nearby repetition or consolidate tables before adding further material.
 
 Aim for 11 pages or fewer at final review. If the paper is in the Scholarship of Application or Discovery category, aim for 10 pages to stay within the decision letter's no-charge allowance, subject to retaining the explanations and evidence requested by the reviewers. The letter gives Scholarship of Integration a 12-page no-charge allowance. These thresholds refer to published journal pages. Confirm the submission category and any applicable charges before final submission.
 
@@ -38,7 +38,9 @@ Reviewer 2 requested reconciliation of grading times and agreement results acros
 
 | 🔴 AE2 · project and participant context | IV-A, Dataset and Table I | Gave project counts by domain without identifying the course or explaining the coursework. | Identifies the 140 team projects as submissions from NIT3004 (Applied Project II), a final-year subject in Victoria University's Bachelor of Information Technology. Describes the team work and retains the five domain counts and submission artifacts. | Gives readers the institutional and curricular context for interpreting the assessment. The exact semesters and participant demographics remain open in the revision tracker. |
 
-**Status** · R1b, R2a–R2f, AE1 and AE2 manuscript edits are awaiting author acceptance. The current red-marked draft is 11 pages. Final page and line numbers will be added to the point-by-point response after pagination is stable.
+| 🔴 AE3 · paired inference | IV-A, Performance Metrics, and IV-B, Error Relative to Expert Consensus | Reported squared error without uncertainty and described the error metric inconsistently. | Adds a retrospective paired comparison of FAIR-GRADER and GPT-4/SKG, with mean absolute errors of 0.16 and 0.51 and a paired difference of −0.35 points (95% project-bootstrap interval [−0.51, −0.20]). | Reports magnitude, uncertainty and direction counts. The [reproduction script](../experiments/paired_agreement.py) runs with `python -m experiments.paired_agreement PATH_TO_WORKBOOK`. Resampling assumes projects are independent and does not establish held-out performance. |
+
+**Status** · R1b, R2a–R2f, and AE1–AE3 manuscript edits are awaiting author acceptance. The current red-marked draft is 11 pages. Final page and line numbers will be added to the point-by-point response after pagination is stable.
 
 ## Full work plan
 
@@ -50,7 +52,7 @@ Source: decision letter to authors, including both reviewer questionnaires. IDs 
 |---|---|---|---|
 | 🔴 AE1 · AE | State evaluation goal and research questions | Frame project-level questions around grading agreement, error and time. Map each question to a comparison and outcome. | IV opening |
 | 🔴 AE2 · AE; R1 Q3 | Describe participants and projects | Course, final-year level, project domains and submission materials are now documented. Check original semesters, selection and any approved aggregate participant details if available. | IV-A, Table I |
-| ⬜ AE3 · AE | Add appropriate inference | Prespecify project as pairing unit and primary comparison. Report paired difference in absolute error and project-bootstrap 95% CI with script and seed. Explain dependence and sampling limits. | IV-B |
+| 🔴 AE3 · AE | Add appropriate inference | Use project pairs for the retrospective comparison of FAIR-GRADER and GPT-4/SKG. Report the paired difference in absolute error and the project-bootstrap 95% interval. Explain dependence and sampling limits. | IV-B |
 | ⬜ AE4 · AE; R2 Q5 | Compare findings with relevant studies | Build a compact comparison of assessment unit, rubric, reference grader, metric and feedback evidence. Cite verified archival studies and explain limits of numerical comparisons. | II, discussion |
 | ⬜ AE5 · AE | Discuss limitations | Cover consensus reference, team-level unit, model/version dependence, calibration provenance, representativeness and absent learning outcomes. | Discussion |
 | ⬜ R1a · flags, Q4 | Typing errors, length and accessibility | Tighten repeated claims; walk through one project in plain language; identify actual model and explain simplex weights. Verify notation and page count. | I, III, whole paper |
