@@ -1,8 +1,29 @@
-# FAIR-GRADER major revision plan
+# FAIR-GRADER revision review
+
+TE-2026-000259 · Target submission 17 December 2026
+
+## Changes awaiting author acceptance
+
+Open the PDF preview in the [Overleaf revision](https://www.overleaf.com/project/6b09619e51145766feb03ac7). Red text marks the revised wording and Table IV. Use the section names below to find each change. Acceptance returns the marked text to its normal color.
+
+Reviewer 2 requested reconciliation of grading times and agreement results across the manuscript (R2e) and an explanation of how Cohen’s kappa was calculated for numerical scores (R2d). Reviewer 1’s questionnaire also flagged conflicting grading times.
+
+| Reviewer item | Where to look | Before | After | Why it addresses the comment |
+|---|---|---|---|---|
+| R2e · timing | Abstract and Introduction, contributions | Claimed about 90% less time. The abstract also claimed a 22-point consistency gain. | Abstract gives 45 to 4 minutes per project (about 91%). Introduction uses the same reduction. The abstract's 22-point claim was removed. | Ties the summary to Table V and removes an agreement claim whose starting value differed from Table IV. |
+| R2e · timing | IV-B, Scalability and Table V | Used “91% faster,” while the conclusion cited 10 to 1 minutes. | Reports 1 minute for GPT-4, 2 with static retrieval, and 4 for FAIR-GRADER. Compared with 45 minutes for human grading, FAIR-GRADER used 41 fewer minutes per project (about 91% less time). | States the unit and denominator. The Table V entries support the revised text. |
+| R2d · method | IV-A, Performance Metrics, Score agreement | Gave the kappa formula and qualitative bands without specifying how numerical totals became categories. | Specifies 140 project pairs per grader against expert consensus. Each integer total is its own category. Defines exact agreement, expected agreement and quadratic weighting. | Readers can reproduce the comparison and see how the weighted measure accounts for the size of a score difference. |
+| R2d and R2e · results | IV-B, Agreement with the Expert Reference and Table IV | Reported 0.57, 0.65, 0.79 and 0.94, with a conflicting description of the comparison as agreement among graders. | Adds exact-match percentages and both kappa columns. Direct GPT-4’s historical 0.65 is disclosed as unreproduced and the recalculated unweighted value is 0.018. | Names the common reference and identifies which result changed and why. |
+| R2e · agreement | IV-C, Experimental Conclusion | Claimed the highest consistency. | States the highest observed agreement under both kappa calculations. | Specifies the metric and confines the comparison to observed results. |
+| R2e · timing and agreement | VI, Conclusion, opening results summary | Gave 10 to 1 minutes and a kappa change from 0.72 to 0.94. | Gives 45 to 4 minutes and weighted kappa of 0.970 for the human grader and 0.993 for FAIR-GRADER. The surrounding results summary also uses more restrained wording about expert alignment and feedback coverage. | Uses the same values as Tables IV and V and identifies the type of kappa. |
+
+**Status** · Both items are implemented and awaiting author acceptance. Final page and line numbers will be added to the point-by-point response after pagination is stable.
+
+## Full work plan
 
 TE-2026-000259 · Target submission: 17 December 2026
 
-Source: decision letter to authors, including both reviewer questionnaires. IDs below are author tracking labels. Q numbers refer to the journal's questionnaire. See the progress log for implemented changes. Record the evidence path or commit, revised page/lines, and response-letter paragraph before closing a row.
+Source: decision letter to authors, including both reviewer questionnaires. IDs below are author tracking labels. Q numbers refer to the journal's questionnaire. The review table above records edits ready for author review. Record the evidence path or commit, revised page/lines, and response-letter paragraph before closing a row.
 
 | ID and source | Requested change | Minimum work and acceptance check | Manuscript target |
 |---|---|---|---|
@@ -31,9 +52,3 @@ Source: decision letter to authors, including both reviewer questionnaires. IDs 
 3. **Evaluation and interpretation.** Complete AE1–3 and R2f/g. Use paired historical scores for inferential analysis. Run a supplementary comparison only for an identified open claim and state the dataset, model version and evaluation unit.
 4. **Manuscript and response.** Complete AE4/5, R1a/c/d and R2h. Amend the manuscript after evidence review. Submit the journal-format manuscript in third person and a short point-by-point response. For each comment cite the action, supporting result and final page/lines. Check the course context, pedagogical problem, educator implications, evaluation evidence and applicable page charges.
 
-## Progress log
-
-| Items | Implementation | Evidence and remaining work |
-|---|---|---|
-| R2e · timing | Aligned abstract, introduction, results and conclusion with Table V in the Overleaf revision. | Mean time was 45 min for the human grader and 4 min for FAIR-GRADER, a reduction of 41 min (91.1%). Final response-letter page and line references are pending. |
-| R2d and R2e · agreement | Revised Section IV and Table IV in the Overleaf revision to define exact-score and quadratic-weighted kappa against expert consensus. | The Numbers workbook shared columns match the complete score workbook on all 140 rows. Exact match counts are 81, 6, 111 and 132 for Human, direct GPT-4, GPT-4/SKG and FAIR-GRADER respectively. Unweighted kappa is 0.565, 0.018, 0.785 and 0.941. Quadratic-weighted kappa is 0.970, 0.923, 0.989 and 0.993. The historical direct GPT-4 value of 0.65 was not reproduced by the documented exact-score calculation. Final response-letter page and line references are pending. |
