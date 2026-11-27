@@ -4,7 +4,7 @@ TE-2026-000259 · Target submission 17 December 2026
 
 ## Manuscript length
 
-The original submission PDF is **11 pages**. The current red-marked Overleaf build is **10 pages** after the AE5 revision. Use 11 pages as the working baseline. A draft of up to 12 pages is acceptable during revision. Check the compiled total after each round. If a change would take the draft beyond 12 pages, trim nearby repetition or consolidate tables before adding further material.
+The original submission PDF is **11 pages**. The current red-marked Overleaf build is **10 pages** after the Reviewer 1 clarity edits. Use 11 pages as the working baseline. A draft of up to 12 pages is acceptable during revision. Check the compiled total after each round. If a change would take the draft beyond 12 pages, trim nearby repetition or consolidate tables before adding further material.
 
 Aim for 11 pages or fewer at final review. If the paper is in the Scholarship of Application or Discovery category, aim for 10 pages to stay within the decision letter's no-charge allowance, subject to retaining the explanations and evidence requested by the reviewers. The letter gives Scholarship of Integration a 12-page no-charge allowance. These thresholds refer to published journal pages. Confirm the submission category and any applicable charges before final submission.
 
@@ -48,7 +48,14 @@ Reviewer 2 requested reconciliation of grading times and agreement results acros
 
 | 🔴 AE5 · evaluation limitations | IV-D, Limitations of the Evaluation | Limitations were dispersed and the conclusion repeated some of them. | Adds one subsection covering the team-project sample, single course, lecturer consensus and unreported inter-lecturer agreement, bootstrap assumption, historical retrieval and calibration provenance, and missing student-level outcomes. | Explains which evidence would be needed for broader generalization, an isolated retrieval effect, subgroup fairness or learning gains. |
 
-**Status** · R1b, R2a–R2h, and AE1–AE5 manuscript edits are awaiting author acceptance. The current red-marked draft is 10 pages. Final page and line numbers will be added to the point-by-point response after pagination is stable.
+| 🔴 R1a · length and clarity | Running header, I, III, IV and VI | LaTeX retained the sample IEEEtran running header, repeated the workflow description, and used first-person language. | Updates the running header, removes repeated summaries, uses third-person prose, and explains simplex projection in plain terms. | Addresses the questionnaire's typing and length concerns. The compiled draft remains 10 pages, compared with 11 pages in the original PDF. |
+| 🔴 R1c · equation and motor references checked | Original PDF, Sections II–III, and draft reviewer response below | The questionnaire refers to a DC motor model, Lyapunov functions and a duplicated Eq. (55). | Checked the submitted PDF. Section II is Related Work, Section III describes the grading framework, and the referenced motor material and Eq. (55) were not found. The applicable scoring pseudocode issue was handled under R1b. | Provides a factual reply anchored to the submitted manuscript and identifies the technical edit that was applicable. |
+
+### Draft response to Reviewer 1 on manuscript references
+
+Thank you for flagging the issues in the equations and pseudocode. In the submitted FAIR-GRADER manuscript, Section II reviews related work and Section III presents the grading model and optimization. The DC-motor and Lyapunov material and Eq. (55) referenced in the questionnaire do not appear in this manuscript. The relevant scoring pseudocode in Algorithm 2 has been revised to specify the outputs and clarify where results can be archived. Algorithm 1 now states the gradient and projection used for rubric-weight calibration.
+
+**Status** · R1a–R1c, R2a–R2h, and AE1–AE5 manuscript edits are awaiting author acceptance. The current red-marked draft is 10 pages. Final page and line numbers will be added to the point-by-point response after pagination is stable.
 
 ## Full work plan
 
@@ -63,9 +70,9 @@ Source: decision letter to authors, including both reviewer questionnaires. IDs 
 | 🔴 AE3 · AE | Add appropriate inference | Use project pairs for the retrospective comparison of FAIR-GRADER and GPT-4/SKG. Report the paired difference in absolute error and the project-bootstrap 95% interval. Explain dependence and sampling limits. | IV-B |
 | 🔴 AE4 · AE; R2 Q5 | Compare findings with relevant studies | Build a compact comparison of assessment unit, rubric, reference grader, metric and feedback evidence. Cite verified archival studies and explain limits of numerical comparisons. | II, discussion |
 | 🔴 AE5 · AE | Discuss limitations | Cover consensus reference, team-level unit, model/version dependence, calibration provenance, representativeness and absent learning outcomes. | Discussion |
-| ⬜ R1a · flags, Q4 | Typing errors, length and accessibility | Tighten repeated claims; walk through one project in plain language; identify actual model and explain simplex weights. Verify notation and page count. | I, III, whole paper |
+| 🔴 R1a · flags, Q4 | Typing errors, length and accessibility | Tighten repeated claims; walk through one project in plain language; identify actual model and explain simplex weights. Verify notation and page count. | I, III, whole paper |
 | 🔴 R1b · Q2/Q4 | Dangling repository operation | Specify Algorithm 2 line 12 input, destination and timing or remove it. Clarify whether stored evaluations become available to later projects. | III-E, Algorithm 2 |
-| ⬜ R1c · Q2/Q4/Q5 | Motor-drive model, Eq. 55, Lyapunov and motor citations | Check submitted PDF against each locator; record what is present. Reply courteously with verified section/equation references for any mismatch. | Response letter |
+| 🔴 R1c · Q2/Q4/Q5 | Motor-drive model, Eq. 55, Lyapunov and motor citations | Check submitted PDF against each locator; record what is present. Reply courteously with verified section/equation references for any mismatch. | Response letter |
 | ⬜ R1d · Q5 | Citation alignment, foundational literature and preprints | Audit cited claims including refs 5–8; add relevant foundational assessment research and check archival versions. Link findings to AE4. | II, references |
 | 🔴 R2a · reasons, Q1/Q2/Q4 | Explain how retrieved examples affect scores and how threshold is chosen | Trace one de-identified submission through extraction, similarity, threshold, branch, retrieved material, criterion justification and weighted total. Explain provenance of threshold. For a new comparison freeze model, prompt and weights; document static miss policy. Show static hit and dynamic fallback, labeling fixtures or new runs. | III-E; example or supplement |
 | 🔴 R2b · reasons, Q1/Q2 | Relate Table II weights to optimized weights | Trace fixed weights, uniform initialization, PGD update and final application. Distinguish historical settings that can be verified from reconstruction choices. Include a worked sum and document unavailable optimized weights. | III-D, Table II |
