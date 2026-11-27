@@ -2,6 +2,12 @@
 
 TE-2026-000259 · Target submission 17 December 2026
 
+## Manuscript length
+
+The original submission PDF and the current red-marked Overleaf build are both **11 pages**. Use 11 pages as the working baseline. A draft of up to 12 pages is acceptable during revision. Check the compiled total after each round. If a change would take the draft beyond 12 pages, trim nearby repetition or consolidate tables before adding further material.
+
+Aim for 11 pages or fewer at final review. If the paper is in the Scholarship of Application or Discovery category, aim for 10 pages to stay within the decision letter's no-charge allowance, subject to retaining the explanations and evidence requested by the reviewers. The letter gives Scholarship of Integration a 12-page no-charge allowance. These thresholds refer to published journal pages. Confirm the submission category and any applicable charges before final submission.
+
 ## Changes awaiting author acceptance
 
 Open the PDF preview in the [Overleaf revision](https://www.overleaf.com/project/6b09619e51145766feb03ac7). Red text marks the revised wording and Table IV. Use the section names below to find each change. Acceptance returns the marked text to its normal color.
